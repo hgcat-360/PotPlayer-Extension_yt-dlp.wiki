@@ -9,11 +9,11 @@ To enable this feature, set the following option in the configuration file:
 
 > [MAINTENANCE] > console_out  
 >  
-> ![2026-01-09_06h48_50](https://github.com/user-attachments/assets/c9350069-adc0-46c9-b283-20c407f916af)  
+> ![2026-01-09_23h33_33](https://github.com/user-attachments/assets/821e93dc-a9ce-4af3-ab13-3f238afa3bed)
 
-After enabling this option, a console window opens when yt-dlp.exe starts running.  
+If this is set to 1, 2, or 3, a console window opens when yt-dlp.exe starts running.  
 
-![2026-01-03_22h09_07](https://github.com/user-attachments/assets/99401f40-5fde-41ad-b623-b5d3a869c33f)  
+![2026-01-09_20h41_06](https://github.com/user-attachments/assets/7f72601d-4a1a-447f-8602-364eacb45b5f)
 
 **Please note that this behavior has important limitations described below.**  
 
@@ -25,7 +25,7 @@ Once opened, the console window:
 - Does not close automatically when playback stops  
 - Is closed only when PotPlayer itself exits  
 
-This is expected behavior and not an error.  
+This is expected behavior for PotPlayer and not an error.  
 To hide the console window temporarily, please minimize the window.  
 To close it completely, set *console_out* to 0 and reopen PotPlayer.  
 
@@ -38,12 +38,12 @@ Please be careful when selecting text in the console.
 
 This is a limitation of the Windows console host (*conhost.exe*).  
 PotPlayer continues to use *conhost.exe* as a terminal application even on Windows 11.  
-This is likely intended to allow the console window to be hidden during normal use.
+One possible reason is that *conhost.exe* makes it easier to keep the console window hidden in normal use.
 
 There are multiple ways to select text in the console.  
 One example is keyboard-based selection, such as using Shift + arrow keys.  
 
-![2026-01-04_00h09_12](https://github.com/user-attachments/assets/43b6ae08-7621-4f64-aad9-7e0042f759b4)  
+![2026-01-09_20h41_54](https://github.com/user-attachments/assets/e7ef3e76-79d7-40f5-925a-d065cbc29aad)
 
 Check the "**Select**" indicator in the console title bar.   
 
@@ -53,14 +53,14 @@ The extension feature will resume when the selection is cleared, as described in
 ## QuickEdit mode warning
 
 The Windows console host has **QuickEdit mode**, which makes mouse operation easier.  
-It is enabled on Windows 10/11 by default and the setting can be accessed in the menu:  
-> Console menu > *Properties*  
+It is enabled on Windows 10/11 by default and the setting can be accessed in the console menu:  
+> Console menu from the title bar > *Properties*  
 > (*Defaults* command is used for general applications besides PotPlayer)  
->   
-> ![2026-01-03_21h52_32](https://github.com/user-attachments/assets/c9f657b6-0582-425a-baca-272b95d527d5)  
 >  
-> ![2026-01-03_21h55_35](https://github.com/user-attachments/assets/279762ea-b6a3-425c-8f5d-88653e43bd54)  
-
+> ![2026-01-09_20h55_52](https://github.com/user-attachments/assets/b3cdcb4a-7a60-4cae-8d33-f418730b8c97)
+> ![2026-01-09_20h50_50](https://github.com/user-attachments/assets/299dfe11-b672-410d-a275-493118972f17)
+>  
+> ![2026-01-09_20h58_58](https://github.com/user-attachments/assets/d2730a86-e2f8-4e7d-a2d9-dc9e663dff05)
 
 **This mode easily causes problems.**  
 If QuickEdit mode is enabled:  
@@ -73,7 +73,7 @@ This means the extension may stop working without the user realizing it.
 Pay attention to the caret position, especially when it is not at the end of the text,
 and to the “**Select**” indicator in the title bar.
 
-![2026-01-03_22h03_01](https://github.com/user-attachments/assets/07b11e82-cae5-45cd-bf49-249868f2d3b8)  
+![2026-01-09_21h04_49](https://github.com/user-attachments/assets/9ab3ce4d-6fb5-4afe-8fd8-1885946529a0)
 
 To avoid this pause, it is safer to turn off QuickEdit mode.  
 But without QuickEdit mode, the mouse wheel scrolling does not work, and copying operations also become more difficult.  
@@ -81,8 +81,7 @@ But without QuickEdit mode, the mouse wheel scrolling does not work, and copying
 The same pause occurs temporarily when using Mark mode:  
 > Console menu > *Edit* > *Mark* (Ctrl+M)  
 >  
-> ![2026-01-03_21h53_22](https://github.com/user-attachments/assets/581c684c-0b0b-4838-9876-5b37b4106a32)  
-
+> ![2026-01-09_20h52_07](https://github.com/user-attachments/assets/71af89eb-3ddd-4508-ad74-f0280cec3865)
 
 ## Clearing the selection
 
@@ -93,7 +92,7 @@ If a selection is found, clear it by:
    (That copies the selection and exits selection mode)  
 
 - Pressing many other keys  
-  (Because PotPlayer does not support interactive editing in the console)  
+  (Keys are not used for interactive text input in PotPlayer's console)
 
 These actions will resume the extension's operation.  
 
