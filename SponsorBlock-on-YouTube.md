@@ -3,11 +3,11 @@
 
 This extension supports [**SponsorBlock**](https://sponsor.ajay.app/) starting from version 251213.  
 
-Using SponsorBlock's chapter feature, you can skip sponsors and other segment types (such as *intro* or *outro*) in YouTube videos.  
-These chapters are contributed by viewers through SponsorBlock-enabled browsers or other applications.  
+Using SponsorBlock's chapter feature, you can skip sponsors and other segment types, such as *intro* or *outro*, in YouTube videos.  
+These chapters are contributed by viewers through SponsorBlock-enabled browsers or other compatible applications.  
 (If a video has no submitted chapters, this method of skipping is not available for that video.)  
 
-These sponsored or promotional segments are parts of the video itself.  
+These sponsored or promotional segments are part of the original video content.  
 If a video already contains its own chapters, they will be partially overwritten by SponsorBlock chapters.  
 
 SponsorBlock provides various categories in addition to *sponsor*.  
@@ -15,12 +15,12 @@ Below is a complex chapter example ([page](https://www.youtube.com/watch?v=4Y4w5
 
 ![2025-12-21_04h15_00](https://github.com/user-attachments/assets/b07802a9-6f30-4604-85da-c9271b311eef)
 
-SponsorBlock chapters have the prefix `<SB` in their titles, which is added by this yt-dlp extension.  
+SponsorBlock chapters have the prefix "<SB" in their titles, which is added by this yt-dlp extension.  
 
 # Categories
 
-Available categeries (See [the SponsorBlock Guidelines](https://wiki.sponsor.ajay.app/w/Guidelines)) :
-|Category (`SponsorBlock`)|Category (`yt-dlp`)|Chapter Title (`yt-dlp Extension`)|
+Available categories (See [the SponsorBlock Guidelines](https://wiki.sponsor.ajay.app/w/Guidelines)) :
+|Category (SponsorBlock)|Category (`yt-dlp`)|Chapter Title (`yt-dlp Extension`)|
 | ---- | ---- | ---- |
 |[`Highlight`](https://wiki.sponsor.ajay.app/w/Highlight)|**`poi_highlight`**|`<SB-Highlight>`|
 |[`Sponsor`](https://wiki.sponsor.ajay.app/w/Sponsor)|**`sponsor`**|`<SB/Sponsor>`|
@@ -58,13 +58,13 @@ sponsor_block=all, -preview, -filler
 >Unlike other categories, ***poi_highlight*** acts as just a marker for navigation, not for auto-skipping.  
 >In PotPlayer, it is displayed as a very short one-second chapter.  
 
-# Skip Feature in PotPlayer
+# Skip feature in PotPlayer
 
 In PotPlayer, any chapter can be skipped using the following commands.  
 - ***Next Bookmark/Chapter*** : Shift+PgDn (default key, configurable)  
 - ***Prev Bookmark/Chapter*** : Shift+PgUp (default key, configurable)  
 
-In addition, PotPlayer provides an **auto-skip feature** that automatically skip chapters/bookmarks with specified titles.  
+In addition, PotPlayer provides an **auto-skip feature** that automatically skips chapters/bookmarks with specified titles.  
 This is especially useful for SponsorBlock chapters.  
 
 To configure auto-skip, open the *Skip Setup* dialog:  
@@ -82,12 +82,12 @@ Multiple strings can be separated by semicolons (;).
 Note that **a space after the semicolon is not allowed here**.  
 
 Example:  
-0
+
 ```
 SB/Sponsor;SB/Unpaid;SB/Interaction
 ```
 
-To match all SponsorBlock chapters at once (except for *Highlight*):  
+To match all SponsorBlock chapters at once (except for *poi_highlight*):  
 
 ```
 <SB/
