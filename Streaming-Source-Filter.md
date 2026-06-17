@@ -1,8 +1,8 @@
 If stream loading is unstable or fails, try changing the source filter used by PotPlayer.
 
-Starting with PotPlayer version 260401, you can choose between `FFmpeg` and `Built-in`.
+Starting with PotPlayer version 260401, you can choose between two source filter types: `FFmpeg` and `Built-in`.
 
-Some streams may work better with a different source filter depending on the website or your environment.
+Depending on the website or your environment, some streams may work better with a different source filter.  
 
 
 ## Checking the current source filter
@@ -31,3 +31,7 @@ Some streams may work better with a different source filter depending on the web
 
 3. Choose `FFmpeg` or `Built-in`
 
+
+>**Note**:  
+Changing this setting does not always change the source filter used for playback.  
+Depending on the media format, PotPlayer may use the same source filter for both FFmpeg and Built-in filter types.  
