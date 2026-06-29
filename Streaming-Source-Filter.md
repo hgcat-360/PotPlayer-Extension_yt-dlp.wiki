@@ -4,8 +4,9 @@ Starting with PotPlayer version 260401, you can choose between two source filter
 
 Depending on the website or your environment, some streams may work better with a different source filter.  
 
+<br>
 
-## Checking the current source filter
+# Checking the current source filter
 
 1. Open `Playback/System Information` (Ctrl+F1)
 
@@ -15,7 +16,9 @@ Depending on the website or your environment, some streams may work better with 
 
 2. Check the source filter at the top of the `[Used Filter List]`
 
-## Changing the source filter (PotPlayer version 260401 or newer)
+<br>
+
+# Changing the source filter (PotPlayer version 260401 or newer)
 
 1. Open `Preferences` (F5)
 
@@ -31,7 +34,39 @@ Depending on the website or your environment, some streams may work better with 
 
 3. Choose `FFmpeg` or `Built-in`
 
+<br>
 
 >**Note**:  
 Changing this setting does not always change the source filter used for playback.  
 Depending on the media format, PotPlayer may use the same source filter for both FFmpeg and Built-in filter types.  
+
+<br>
+
+## Live streams
+
+For standard live streams, you can choose between the following source filters.  
+
+- `Built-in HTTP Live Streaming Source`  
+  
+  Setting: `FFmpeg` (Auto select)  
+  When using this source filter with services such as *YouTube Live* or *Twitch Live*, you may encounter an issue where audio plays but video does not.  
+  In that case, check the `H.264 MVC 3D Decoder` setting in PotPlayer's preferences and try disabling it if it is enabled.  
+  
+  <img width="697" height="602" alt="2026-06-30_02h25_08" src="https://github.com/user-attachments/assets/8be1b37e-447c-4d37-9bb0-e5e6d6c7fdeb" />
+
+<br>
+
+- `Built-in HLS Source`  
+  
+  Setting: `Built-in`  
+  Uses the `Kakao Audio` decoder for audio playback.  
+  In some environments, playback may be less smooth than with `Built-in HTTP Live Streaming Source`.  
+  If you watch *Twitch Live* with the `twitch_live_vod` setting enabled in this extension, this source filter may allow you to rewind a live stream to the beginning.  
+
+<br>
+
+>**Note**:  
+PotPlayer's built-in feature uses `Built-in DASH Source` for *YouTube Live*.  
+
+<br>
+
