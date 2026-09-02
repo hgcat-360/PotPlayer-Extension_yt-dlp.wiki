@@ -66,7 +66,7 @@ For standard live streams, you can choose between the following source filters.
 <br>
 
 >**Note**:  
-PotPlayer's built-in feature uses `Built-in DASH Source` for *YouTube Live*.  
+PotPlayer's built-in feature uses `Built-in HLS Source` for *YouTube Live* in version 260819.  
 
 <br>
 
