@@ -6,7 +6,7 @@ When watching online videos or listening to music, some services may require you
 On YouTube, for example, certain videos — or even all videos under some conditions — cannot be played unless you are logged in.  
 
 In such cases, as of 2025, using cookies is generally the most practical method for authentication.  
-you must pass the cookies from your browser to yt-dlp to log in to each service.  
+You must pass the cookies from your browser to yt-dlp to log in to each service.  
 
 There are two ways to do this:  
 
@@ -22,7 +22,7 @@ You will need to use Firefox and log in to the target websites in advance.
 > Chromium-based browsers (e.g., Chrome, Edge) previously supported automatic cookie extraction, but this stopped working around June 2024 due to security restrictions.
 > In the future, Firefox might also block automatic extraction.
 
-In the extension’s configuration file, set the "*cookie_browser*" key in the [COOKIE] section like this:  
+In the extension’s configuration file, set the ***cookie_browser*** key in the [COOKIE] section like this:  
 
 ```
 cookie_browser=firefox
@@ -46,21 +46,21 @@ Even if you primarily use Chrome or Edge, you can keep Firefox as a secondary br
 
 See also: [yt-dlp Wiki – Extractors](https://github.com/yt-dlp/yt-dlp/wiki/Extractors)
 
-Here, we use Chrome and its extension "*Get cookies.txt LOCALLY*" as an example.  
+Here, we use Chrome and its extension "***Get cookies.txt LOCALLY***" as an example.  
 This procedure also works for most other browsers.  
 
-**Note: Do not confuse "*Get cookies.txt LOCALLY*" with "*Get cookies.txt*" (without LOCALLY).**
+Note: Do not confuse "***Get cookies.txt LOCALLY***" with "***Get cookies.txt***" (without LOCALLY).
 The one without "LOCALLY" is prohibited as malware.
 
 1. Log in to the target website in Chrome.  
 
-2. Install "["*Get cookies.txt LOCALLY*"](https://chromewebstore.google.com/detail/get-cookiestxt-locally/cclelndahbckbenkjhflpdbgdldlbecc).  
-	> "Get cookies.txt LOCALLY" works in other Chromium-based browsers (e.g., Edge).
+2. Install "[*Get cookies.txt LOCALLY*](https://chromewebstore.google.com/detail/get-cookiestxt-locally/cclelndahbckbenkjhflpdbgdldlbecc)".  
+	> "*Get cookies.txt LOCALLY*" also works in other Chromium-based browsers (e.g., Edge).
 
-3. Use the extension to create a cookie file and save it in a safe folder with no access restrictions.  
+3. Use "*Get cookies.txt LOCALLY*" to create a cookie file and save it in a folder that does not have access restrictions but is difficult for others to find.
 	>For detailed extraction methods, see the next chapter. ([simple method](#simple-method--add-websites-one-by-one) and [stable method](#stable-method--prevent-interference-with-browser))  
 
-4. In the extension’s configuration file, set the "*cookie_file*" key in the [COOKIE] section to the cookie file you saved:  
+4. In the extension’s configuration file, set the `cookie_file` key in the [COOKIE] section to the cookie file you saved:  
 	>This cookie file is updated by yt-dlp.exe each time it is used.  
 	>Example 1  
 	>```
@@ -73,28 +73,28 @@ The one without "LOCALLY" is prohibited as malware.
 	>cookie_file=%APPDATA%\PotPlayerMini64\Extension\Media\PlayParse\cookies01.txt
 	>```
 
-## Simple method – add websites one by one
+## Simple method – Add websites one by one
 
 1. Open and log in to the target site in Chrome.  
 
-2. Use **Export As** in the extension to save its cookies.  
+2. Use [**Export As**] in "***Get cookies.txt LOCALLY***" to save its cookies.  
 
 3. For multiple sites, repeat and merge into one file.  
 
 If you log out in your browser, these cookies become invalid and must be re-extracted.  
 For independent cookies unaffected by your browser’s logout status, use the next stable method.  
 
-When saving a cookie file, the **[Export All Cookies]** button collects all browser cookies in a single step.  
+When saving a cookie file, the [**Export All Cookies**] button collects all browser cookies in a single step.  
 However, this is not recommended for security reasons, as it may include cookies from unrelated sites, such as financial services.  
 While this button is also used in the next “stable method”, it only collects cookies limited to the sessions of a temporary incognito/private window in that case.  
 
-## Stable method – prevent interference with browser
+## Stable method – Prevent interference with browser
 
 Uses a browser’s Incognito window to store all necessary cookies independently.  
 
 **An Incognito window** is also called **a Private window** or **an InPrivate window**, depending on the browser.  
 
-1. Open the details of "*Get cookies.txt LOCALLY*" from Chrome’s extension settings and enable it to run in Incognito mode.  
+1. Open the details of "***Get cookies.txt LOCALLY***" from Chrome’s extension settings and enable it to run in Incognito mode.  
 
 2. Open a Chrome Incognito window.  
 	> The Incognito window can be opened via the menu button at the top right of the browser.  
@@ -116,13 +116,13 @@ This method creates cookies with tokens separate from your browser, reducing pos
 
 ## For Firefox
 
-Firefox also supports manual cookie extraction via its add-on [cookies.txt](https://addons.mozilla.org/firefox/addon/cookies-txt/).  
+Firefox also supports manual cookie extraction via its add-on "[cookies.txt](https://addons.mozilla.org/firefox/addon/cookies-txt/)".  
 
 With the "simple method" above, you can choose which container’s cookies to export if using [Multi-Account Containers](https://support.mozilla.org/kb/containers).  
 
 With the "stable method" above. PotPlayer/yt-dlp will not be affected by the Firefox's login status.  
 
-## Additional Notes
+## Additional notes
 
 Unless you log out, cookies usually last for months, but they can expire or be invalidated at any time.  
 If that happens, recreate the cookie file.  
