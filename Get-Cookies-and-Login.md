@@ -22,7 +22,7 @@ You will need to use Firefox and log in to the target websites in advance.
 > Chromium-based browsers (e.g., Chrome, Edge) previously supported automatic cookie extraction, but this stopped working around June 2024 due to security restrictions.
 > In the future, Firefox might also block automatic extraction.
 
-In the extension’s configuration file, set the ***cookie_browser*** key in the [COOKIE] section like this:  
+In the extension’s configuration file, set the `cookie_browser` key in the [COOKIE] section like this:  
 
 ```
 cookie_browser=firefox
