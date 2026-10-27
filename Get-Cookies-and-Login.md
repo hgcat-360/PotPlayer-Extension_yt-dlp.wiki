@@ -52,10 +52,10 @@ This procedure also works for most other browsers.
 Note: Do not confuse "***Get cookies.txt LOCALLY***" with "***Get cookies.txt***" (without LOCALLY).
 The one without "LOCALLY" is prohibited as malware.
 
-1. Log in to the target website in Chrome.  
-
-2. Install "[*Get cookies.txt LOCALLY*](https://chromewebstore.google.com/detail/get-cookiestxt-locally/cclelndahbckbenkjhflpdbgdldlbecc)".  
+1. Add "[*Get cookies.txt LOCALLY*](https://chromewebstore.google.com/detail/get-cookiestxt-locally/cclelndahbckbenkjhflpdbgdldlbecc)" to Chrome.  
 	> "*Get cookies.txt LOCALLY*" also works in other Chromium-based browsers (e.g., Edge).
+
+2. Log in to the target website in Chrome.  
 
 3. Use "*Get cookies.txt LOCALLY*" to create a cookie file and save it in a folder that does not have access restrictions but is difficult for others to find.  
 	>For detailed extraction methods, see the next chapter. ([simple method](#simple-method--add-websites-one-by-one) and [stable method](#stable-method--prevent-interference-with-browser))  
@@ -78,20 +78,20 @@ The one without "LOCALLY" is prohibited as malware.
 
 1. Open and log in to the target site in Chrome.  
 
-2. Use [**Export As**] in "***Get cookies.txt LOCALLY***" to save its cookies.  
+2. Use the [**Export As**] button in "***Get cookies.txt LOCALLY***" to save its cookies.  
 
-3. For multiple sites, repeat and merge into one file.  
+3. For multiple sites, repeat steps 1 and 2, and merge the cookies into a single file.  
 
 If you log out in your browser, these cookies become invalid and must be re-extracted.  
-For independent cookies unaffected by your browser’s logout status, use the next stable method.  
+For cookies that are independent of your browser's logout status, use the next stable method.  
 
 When saving a cookie file, the [**Export All Cookies**] button collects all browser cookies in a single step.  
 However, this is not recommended for security reasons, as it may include cookies from unrelated sites, such as financial services.  
-While this button is also used in the next “stable method”, it only collects cookies limited to the sessions of a temporary incognito/private window in that case.  
+While this button is also used in the next “stable method”, it only collects cookies from the sessions in a temporary incognito/private window in that case.  
 
-## Stable method – Prevent interference with browser
+## Stable method – Prevent interference with the browser
 
-Uses a browser’s Incognito window to store all necessary cookies independently.  
+This method uses a browser’s Incognito window to store all necessary cookies independently.  
 
 **An Incognito window** is also called **a Private window** or **an InPrivate window**, depending on the browser.  
 
@@ -102,7 +102,7 @@ Uses a browser’s Incognito window to store all necessary cookies independently
 	> To prevent unnecessary cookies, keep options like "Block third-party cookies" or "Enhanced tracking prevention" enabled.  
 
 3. Open the target websites one by one in the Incognito window, log in to your accounts on each site, then close their tabs.  
-	> Do not close the Incognito window itself, close only the individual website tabs.  
+	> Do not close the Incognito window itself; close only the individual website tabs.  
 	> To avoid the Incognito window closing automatically, open a new tab before closing a website tab.  
 	> Make sure not to log out of the websites; simply close the tabs while logged in.  
 
@@ -113,7 +113,7 @@ Uses a browser’s Incognito window to store all necessary cookies independently
 	> Closing the Incognito window discards its cookies from the browser,  
 	> leaving only the copied cookies and associated tokens for yt-dlp.  
 
-This method creates cookies with tokens separate from your browser, reducing possible conflicts.  
+This method creates cookies with tokens that are separate from your browser, reducing possible conflicts.  
 
 ## For Firefox
 
